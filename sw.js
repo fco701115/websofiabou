@@ -1,9 +1,9 @@
-const CACHE_NAME = 'sofia-cache-v6';
+const CACHE_NAME = 'sofia-cache-v7';
 const PRECACHE_URLS = [
   '/',
   '/index.html',
-  '/css/styles.css?v=31',
-  '/js/script.js?v=26',
+  '/css/styles.css?v=33',
+  '/js/script.js?v=27',
   '/Logo-Boutique-Sofia-2.png',
   '/icono-192.png',
   'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css'

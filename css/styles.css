@@ -542,6 +542,11 @@ button {
   color: #1a1a1a;
 }
 
+/* Slide con orden 3: título en blanco */
+.banner-slide[data-sort="3"] .banner-title {
+  color: #ffffff;
+}
+
 .banner-subtitle {
   font-size: 1rem;
   opacity: 0.9;

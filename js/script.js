@@ -3530,7 +3530,7 @@ function renderBanner() {
   if (bannerSlidesData.length === 1) {
     const s = bannerSlidesData[0];
     container.innerHTML = `
-      <div class="banner-slide active" style="background-image: url('${s.image || ''}')">
+      <div class="banner-slide active" data-sort="${s.sort_order ?? ''}" style="background-image: url('${s.image || ''}')">
         <div class="banner-content">
           <span class="banner-tag">${s.title}</span>
           <h1 class="banner-title">${s.subtitle || ''}</h1>
@@ -3546,7 +3546,7 @@ function renderBanner() {
   }
 
   container.innerHTML = bannerSlidesData.map((s, i) => `
-    <div class="banner-slide ${i === 0 ? 'active' : ''}" style="background-image: url('${s.image || ''}')">
+    <div class="banner-slide ${i === 0 ? 'active' : ''}" data-sort="${s.sort_order ?? ''}" style="background-image: url('${s.image || ''}')">
       <div class="banner-content">
         <span class="banner-tag">${s.title}</span>
         <h1 class="banner-title">${s.subtitle || ''}</h1>
